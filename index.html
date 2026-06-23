@@ -1,11 +1,358 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ultimate HTML Showcase">
+<meta name="keywords" content="HTML">
+<meta name="author" content="You">
+<title>Ultimate Pure HTML Showcase</title>
 </head>
+
 <body>
-    <h1>Hello, World gdilesha!</h1>
+
+<header>
+<h1>Ultimate HTML Showcase</h1>
+<nav>
+<a href="#forms">Forms</a> |
+<a href="#tables">Tables</a> |
+<a href="#media">Media</a>
+</nav>
+</header>
+
+<main>
+
+<section>
+<h2>Text Elements</h2>
+
+<p>This is a paragraph.</p>
+
+<strong>Strong</strong><br>
+<em>Emphasis</em><br>
+<mark>Marked</mark><br>
+<small>Small</small><br>
+<del>Deleted</del><br>
+<ins>Inserted</ins><br>
+
+H<sub>2</sub>O<br>
+x<sup>2</sup><br>
+
+<abbr title="HyperText Markup Language">HTML</abbr><br>
+
+<q>Inline quote</q>
+
+<blockquote>
+Large quotation block.
+</blockquote>
+
+<cite>Book title</cite>
+
+<address>
+123 Street<br>
+Country
+</address>
+
+<code>
+console.log("Hello");
+</code>
+
+<pre>
+Preformatted
+    Text
+</pre>
+
+<kbd>Ctrl + S</kbd>
+
+<samp>Output</samp>
+
+<var>x</var>
+
+<hr>
+
+</section>
+
+<section>
+
+<h2>Lists</h2>
+
+<ul>
+<li>One</li>
+<li>Two</li>
+</ul>
+
+<ol>
+<li>First</li>
+<li>Second</li>
+</ol>
+
+<dl>
+<dt>HTML</dt>
+<dd>Markup Language</dd>
+</dl>
+
+</section>
+
+<section id="tables">
+
+<h2>Tables</h2>
+
+<table border="1">
+<caption>Student Data</caption>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Marks</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>John</td>
+<td>95</td>
+</tr>
+</tbody>
+
+<tfoot>
+<tr>
+<td>Total</td>
+<td>95</td>
+</tr>
+</tfoot>
+
+</table>
+
+</section>
+
+<section id="forms">
+
+<h2>Advanced Form</h2>
+
+<form>
+
+<fieldset>
+<legend>Personal Info</legend>
+
+<label>Name</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email">
+
+<label>Password</label>
+<input type="password">
+
+<label>Number</label>
+<input type="number">
+
+<label>Range</label>
+<input type="range">
+
+<label>Date</label>
+<input type="date">
+
+<label>Time</label>
+<input type="time">
+
+<label>Month</label>
+<input type="month">
+
+<label>Week</label>
+<input type="week">
+
+<label>Color</label>
+<input type="color">
+
+<label>Search</label>
+<input type="search">
+
+<label>URL</label>
+<input type="url">
+
+<label>Phone</label>
+<input type="tel">
+
+<label>File</label>
+<input type="file">
+
+<label>Radio</label>
+<input type="radio" name="r">
+
+<label>Checkbox</label>
+<input type="checkbox">
+
+<br><br>
+
+<select>
+<option>HTML</option>
+<option>CSS</option>
+</select>
+
+<br><br>
+
+<textarea rows="4" cols="40"></textarea>
+
+<br><br>
+
+<input list="languages">
+
+<datalist id="languages">
+<option value="HTML">
+<option value="CSS">
+<option value="JavaScript">
+</datalist>
+
+<br><br>
+
+<meter min="0" max="100" value="80"></meter>
+
+<br><br>
+
+<progress value="70" max="100"></progress>
+
+<br><br>
+
+<button>Submit</button>
+
+</fieldset>
+
+</form>
+
+</section>
+
+<section id="media">
+
+<h2>Media</h2>
+
+<picture>
+<source media="(min-width:800px)"
+srcset="large.jpg">
+<img src="image.jpg" alt="image" width="200">
+</picture>
+
+<figure>
+<img src="image.jpg" width="200">
+<figcaption>Figure Caption</figcaption>
+</figure>
+
+<audio controls>
+<source src="audio.mp3">
+</audio>
+
+<video controls width="300">
+<source src="video.mp4">
+</video>
+
+</section>
+
+<section>
+
+<h2>Details</h2>
+
+<details>
+<summary>Click Me</summary>
+Hidden content.
+</details>
+
+</section>
+
+<section>
+
+<h2>Ruby Annotation</h2>
+
+<ruby>
+漢
+<rt>Kan</rt>
+</ruby>
+
+</section>
+
+<section>
+
+<h2>Bi-Directional Text</h2>
+
+<bdo dir="rtl">
+Hello World
+</bdo>
+
+</section>
+
+<section>
+
+<h2>Time Element</h2>
+
+<time datetime="2026-06-23">
+June 23, 2026
+</time>
+
+</section>
+
+<section>
+
+<h2>SVG</h2>
+
+<svg width="200" height="100">
+<circle cx="50" cy="50" r="40"/>
+</svg>
+
+</section>
+
+<section>
+
+<h2>Canvas</h2>
+
+<canvas width="200" height="100">
+Canvas not supported
+</canvas>
+
+</section>
+
+<section>
+
+<h2>Iframe</h2>
+
+<iframe
+src="https://example.com"
+width="400"
+height="200">
+</iframe>
+
+</section>
+
+<section>
+
+<h2>Template</h2>
+
+<template>
+<p>This template is not displayed.</p>
+</template>
+
+</section>
+
+<section>
+
+<h2>Dialog</h2>
+
+<dialog open>
+This is a dialog.
+</dialog>
+
+</section>
+
+<article>
+<h2>Article</h2>
+<p>Article content.</p>
+</article>
+
+<aside>
+Sidebar information.
+</aside>
+
+</main>
+
+<footer>
+<p>Footer</p>
+</footer>
+
 </body>
 </html>
